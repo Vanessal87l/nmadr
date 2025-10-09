@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+padding: 0;
+
+}
+
+.p1{
+    color: #245657;
+}
+.p2{
+    color: #2c765d;
+}
+.p3{
+    color: #8b2e52;
+}
+p{
+    font-size: 20px;
+}
+.div_back{
+    background-size: cover;
+    width: 100%;
+    height: 400px;
+    gap: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+flex-direction: column;
+background-image: url("https://t3.ftcdn.net/jpg/02/13/56/78/360_F_213567841_SiyyM6H4y067caRy58iLulWazeezPaui.jpg");
+}
+.btn-1,.btn-2{
+    width: 80px;
+    font-size: 17px;
+color: #242628;
+    border-radius: 15px;
+    background: #66686a;
+    height: 30px;
+border: #245657 2px solid;
+}
+.btn-2:active{
+    background-color: #516aa4;
+}
+.btn-1:active{
+    background-color: #476d92;
+}
+.btn-div{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: row;
+}
